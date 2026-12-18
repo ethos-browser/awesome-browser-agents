@@ -1,0 +1,9 @@
+{
+  "name": "awesome-browser-agents",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "build:check": "bun scripts/build.ts --check"
+  }
+}

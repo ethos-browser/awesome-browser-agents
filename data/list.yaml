@@ -1,0 +1,838 @@
+# Source of truth for README.md. Edit this file, then run `bun run build`.
+# Entry fields: name, url, desc (one factual sentence ending in a period),
+# optional repo (owner/name on GitHub, adds a stars badge), license (SPDX id),
+# tags (see `tags` below).
+
+tags:
+  hosted: Managed service.
+  self-hosted: Runs on your own machines or cloud.
+  open-source: Source code is public under an OSI-approved license.
+  source-available: Source is public under a non-OSI license (SSPL, ELv2, PolyForm).
+  free-tier: Hosted plan with free usage.
+  invite-only: Access by application or waitlist.
+  paper: Peer-reviewed or preprint research.
+
+sections:
+  - title: Cloud browser infrastructure
+    intro: Managed browsers that an agent or script drives over CDP, Playwright, Puppeteer or a vendor SDK.
+    entries:
+      - name: Browserbase
+        url: https://www.browserbase.com
+        desc: Serverless headless Chrome with session recording, live view, persistent contexts and a Playwright/Puppeteer-compatible endpoint.
+        tags: [hosted, free-tier]
+      - name: Steel
+        url: https://steel.dev
+        repo: steel-dev/steel-browser
+        license: Apache-2.0
+        desc: Browser API for agents with session reuse, live view and replays; the core browser server is open source.
+        tags: [hosted, self-hosted, open-source, free-tier]
+      - name: Hyperbrowser
+        url: https://www.hyperbrowser.ai
+        desc: Cloud browsers with session APIs, scraping endpoints and hosted agents (Browser Use, Claude and OpenAI computer use).
+        tags: [hosted, free-tier]
+      - name: Kernel
+        url: https://www.kernel.sh
+        repo: kernel/kernel-images
+        license: Apache-2.0
+        desc: Browsers-as-a-service with fast cold starts, persistent profiles, live view and replays; the browser images are open source.
+        tags: [hosted, open-source, free-tier]
+      - name: Anchor Browser
+        url: https://anchorbrowser.io
+        desc: Cloud browsers for agentic workflows with authenticated profiles, live view and a task API.
+        tags: [hosted, free-tier]
+      - name: Airtop
+        url: https://www.airtop.ai
+        desc: Cloud browsers controlled with natural-language prompts, with profile persistence and live view for human takeover.
+        tags: [hosted, free-tier]
+      - name: Browserless
+        url: https://www.browserless.io
+        repo: browserless/browserless
+        license: SSPL-1.0
+        desc: Headless Chrome, Firefox and WebKit in Docker or as a hosted service, with REST APIs and BrowserQL.
+        tags: [hosted, self-hosted, source-available, free-tier]
+      - name: Browser Use Cloud
+        url: https://cloud.browser-use.com
+        desc: Hosted browsers and agent runs from the Browser Use team, with an API, live preview and saved profiles.
+        tags: [hosted, free-tier]
+      - name: Notte
+        url: https://www.notte.cc
+        repo: nottelabs/notte
+        license: SSPL-1.0
+        desc: Cloud browser sessions, hosted agents, credential vaults and agent identities, with a source-available framework.
+        tags: [hosted, source-available, free-tier]
+      - name: Cloudflare Browser Run
+        url: https://developers.cloudflare.com/browser-run/
+        desc: Headless Chrome on Cloudflare's network, driven from Workers via Puppeteer, Playwright or REST endpoints.
+        tags: [hosted, free-tier]
+      - name: Amazon Bedrock AgentCore Browser
+        url: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/browser-tool.html
+        desc: Managed, isolated browser runtime for agents on AWS with live view and session recording.
+        tags: [hosted]
+      - name: E2B Desktop
+        url: https://e2b.dev
+        repo: e2b-dev/desktop
+        license: Apache-2.0
+        desc: Cloud sandboxes with a full graphical desktop and browser for computer-use agents.
+        tags: [hosted, open-source, free-tier]
+      - name: AIO Sandbox
+        url: https://github.com/agent-infra/sandbox
+        repo: agent-infra/sandbox
+        license: Apache-2.0
+        desc: Docker image bundling a browser, shell, file system, VS Code Server and MCP endpoints for agents.
+        tags: [self-hosted, open-source]
+      - name: Cua
+        url: https://cua.ai
+        repo: trycua/cua
+        license: MIT
+        desc: Open-source sandboxes, drivers and SDKs for computer-use agents across macOS, Linux and Windows.
+        tags: [hosted, self-hosted, open-source]
+
+  - title: Browser engines and automation libraries
+    intro: The layer agents sit on. Most agent frameworks wrap one of these.
+    entries:
+      - name: Playwright
+        url: https://playwright.dev
+        repo: microsoft/playwright
+        license: Apache-2.0
+        desc: Cross-browser automation for Chromium, Firefox and WebKit with auto-waiting, tracing and accessibility snapshots.
+        tags: [open-source]
+      - name: Puppeteer
+        url: https://pptr.dev
+        repo: puppeteer/puppeteer
+        license: Apache-2.0
+        desc: Node.js API for Chrome and Firefox over CDP and WebDriver BiDi.
+        tags: [open-source]
+      - name: Selenium
+        url: https://www.selenium.dev
+        repo: SeleniumHQ/selenium
+        license: Apache-2.0
+        desc: WebDriver-based automation with bindings for Java, Python, C#, Ruby and JavaScript.
+        tags: [open-source]
+      - name: WebdriverIO
+        url: https://webdriver.io
+        repo: webdriverio/webdriverio
+        license: MIT
+        desc: Node.js automation framework over WebDriver and WebDriver BiDi.
+        tags: [open-source]
+      - name: chromedp
+        url: https://github.com/chromedp/chromedp
+        repo: chromedp/chromedp
+        license: MIT
+        desc: Drives Chrome from Go over the Chrome DevTools Protocol with no external dependencies.
+        tags: [open-source]
+      - name: Rod
+        url: https://go-rod.github.io
+        repo: go-rod/rod
+        license: MIT
+        desc: Go driver for CDP with a high-level API and helpers for concurrency and iframes.
+        tags: [open-source]
+      - name: Lightpanda
+        url: https://lightpanda.io
+        repo: lightpanda-io/browser
+        license: AGPL-3.0
+        desc: Headless browser written in Zig for automation and agents, with a CDP server and low memory use.
+        tags: [open-source, hosted]
+      - name: chrome-headless-shell
+        url: https://developer.chrome.com/blog/chrome-headless-shell
+        desc: Standalone build of Chrome's old headless mode, lighter than full Chrome for automation workloads.
+        tags: [open-source]
+      - name: Crawlee
+        url: https://crawlee.dev
+        repo: apify/crawlee
+        license: Apache-2.0
+        desc: Node.js and Python library for crawling and browser automation with queues, retries and session pools.
+        tags: [open-source]
+      - name: Browser4
+        url: https://github.com/platonai/Browser4
+        repo: platonai/Browser4
+        license: Apache-2.0
+        desc: JVM browser automation platform with an agent harness, CLI and large-scale extraction.
+        tags: [open-source]
+
+  - title: Agent frameworks
+    intro: Libraries that turn a model into an agent that reads pages and acts in a browser.
+    entries:
+      - name: Browser Use
+        url: https://browser-use.com
+        repo: browser-use/browser-use
+        license: MIT
+        desc: Python framework that lets LLMs control a Playwright/CDP browser using DOM extraction and vision.
+        tags: [open-source]
+      - name: Stagehand
+        url: https://www.stagehand.dev
+        repo: browserbase/stagehand
+        license: MIT
+        desc: TypeScript and Python SDK that mixes code with natural-language `act`, `extract` and `observe` primitives.
+        tags: [open-source]
+      - name: Skyvern
+        url: https://www.skyvern.com
+        repo: Skyvern-AI/skyvern
+        license: AGPL-3.0
+        desc: Vision-and-LLM workflow automation for browser tasks, with a workflow builder and a hosted cloud.
+        tags: [open-source, hosted]
+      - name: Magnitude
+        url: https://github.com/magnitudedev/browser-agent
+        repo: magnitudedev/browser-agent
+        license: Apache-2.0
+        desc: Vision-first browser agent framework that uses visually grounded models for interaction and testing.
+        tags: [open-source]
+      - name: Midscene.js
+        url: https://midscenejs.com
+        repo: web-infra-dev/midscene
+        license: MIT
+        desc: Vision-driven UI automation for web, Android and iOS with natural-language actions and assertions.
+        tags: [open-source]
+      - name: Page Agent
+        url: https://github.com/alibaba/page-agent
+        repo: alibaba/page-agent
+        license: MIT
+        desc: JavaScript agent that runs inside the page and controls its UI from natural-language instructions.
+        tags: [open-source]
+      - name: HyperAgent
+        url: https://github.com/hyperbrowserai/HyperAgent
+        repo: hyperbrowserai/HyperAgent
+        license: AGPL-3.0
+        desc: Playwright extension that adds AI actions and an autonomous task mode.
+        tags: [open-source]
+      - name: AgentQL
+        url: https://www.agentql.com
+        repo: tinyfish-io/agentql
+        license: MIT
+        desc: Query language and SDKs that locate elements and extract data by meaning rather than selectors.
+        tags: [open-source, hosted]
+      - name: Amazon Nova Act
+        url: https://nova.amazon.com/act
+        repo: aws/nova-act
+        license: Apache-2.0
+        desc: AWS service and Python SDK for building browser agents from small, reliable steps.
+        tags: [hosted]
+      - name: Agent-E
+        url: https://github.com/EmergenceAI/Agent-E
+        repo: EmergenceAI/Agent-E
+        license: MIT
+        desc: Hierarchical planner-and-navigator web agent built on AutoGen and Playwright.
+        tags: [open-source]
+      - name: Eko
+        url: https://github.com/FellouAI/eko
+        repo: FellouAI/eko
+        license: MIT
+        desc: JavaScript framework for agentic workflows that run in the browser, an extension or Node.js.
+        tags: [open-source]
+      - name: Libretto
+        url: https://github.com/cashew-labs/libretto
+        repo: cashew-labs/libretto
+        license: MIT
+        desc: Toolkit for generating and maintaining deterministic browser automations with AI.
+        tags: [open-source]
+      - name: Workflow Use
+        url: https://github.com/browser-use/workflow-use
+        repo: browser-use/workflow-use
+        license: AGPL-3.0
+        desc: Records browser workflows once and replays them deterministically, with an agent as fallback.
+        tags: [open-source]
+      - name: CUAWright
+        url: https://github.com/microsoft/CUAWright
+        repo: microsoft/CUAWright
+        license: MIT
+        desc: Minimal browser and desktop agent framework from Microsoft Research for long-horizon tasks.
+        tags: [open-source]
+      - name: MagenticLite
+        url: https://github.com/microsoft/magentic-ui
+        repo: microsoft/magentic-ui
+        license: MIT
+        desc: Microsoft Research's experimental human-centered agent for the browser and local files, formerly Magentic-UI.
+        tags: [open-source]
+
+  - title: MCP servers and CLIs
+    intro: Give coding agents and chat clients a browser as a tool.
+    entries:
+      - name: Playwright MCP
+        url: https://github.com/microsoft/playwright-mcp
+        repo: microsoft/playwright-mcp
+        license: Apache-2.0
+        desc: MCP server that exposes Playwright through accessibility snapshots rather than screenshots.
+        tags: [open-source]
+      - name: Chrome DevTools MCP
+        url: https://github.com/ChromeDevTools/chrome-devtools-mcp
+        repo: ChromeDevTools/chrome-devtools-mcp
+        license: BSD-3-Clause
+        desc: MCP server from the Chrome DevTools team for driving, debugging and profiling a live Chrome.
+        tags: [open-source]
+      - name: agent-browser
+        url: https://github.com/vercel-labs/agent-browser
+        repo: vercel-labs/agent-browser
+        license: Apache-2.0
+        desc: Browser automation CLI for agents with compact snapshots and element refs.
+        tags: [open-source]
+      - name: Browser Harness
+        url: https://github.com/browser-use/browser-harness
+        repo: browser-use/browser-harness
+        license: MIT
+        desc: Connects Claude Code, Codex or Cursor to your own signed-in Chrome.
+        tags: [open-source]
+      - name: Browser MCP
+        url: https://browsermcp.io
+        repo: BrowserMCP/mcp
+        license: Apache-2.0
+        desc: MCP server plus Chrome extension that automates your existing browser profile.
+        tags: [open-source]
+      - name: Chrome MCP Server
+        url: https://github.com/hangwin/mcp-chrome
+        repo: hangwin/mcp-chrome
+        license: MIT
+        desc: Chrome extension that exposes browser control, tabs, history and semantic search over MCP.
+        tags: [open-source]
+      - name: Playwriter
+        url: https://github.com/remorses/playwriter
+        repo: remorses/playwriter
+        license: MIT
+        desc: Chrome extension and CLI that let agents run Playwright snippets in your own browser.
+        tags: [open-source]
+      - name: Firefox MCP
+        url: https://github.com/mozilla/firefox-mcp
+        repo: mozilla/firefox-mcp
+        license: Apache-2.0
+        desc: Mozilla's MCP server for browsing and debugging pages in Firefox.
+        tags: [open-source]
+      - name: OpenCLI
+        url: https://github.com/jackwener/OpenCLI
+        repo: jackwener/OpenCLI
+        license: Apache-2.0
+        desc: Turns websites into CLI commands and drives a signed-in Chrome for coding agents.
+        tags: [open-source]
+      - name: BrowserSkill
+        url: https://github.com/Tencent/BrowserSkill
+        repo: Tencent/BrowserSkill
+        license: MIT
+        desc: CLI and extension that let agents use your signed-in browser in background tabs.
+        tags: [open-source]
+      - name: mcp-browser-use
+        url: https://github.com/Saik0s/mcp-browser-use
+        repo: Saik0s/mcp-browser-use
+        license: MIT
+        desc: MCP server that runs Browser Use agents and deep-research tasks.
+        tags: [open-source]
+      - name: Browserbase Skills
+        url: https://github.com/browserbase/skills
+        repo: browserbase/skills
+        desc: Agent skills that give coding agents web access through Browserbase.
+
+  - title: Computer-use models and APIs
+    intro: Models that read screenshots and emit clicks and keystrokes.
+    entries:
+      - name: OpenAI computer use
+        url: https://platform.openai.com/docs/guides/tools-computer-use
+        desc: Computer-use tool in the Responses API, with a sample app for browser and desktop environments.
+        tags: [hosted]
+      - name: Claude computer use
+        url: https://docs.claude.com/en/docs/agents-and-tools/tool-use/computer-use-tool
+        desc: Anthropic's computer-use tool for Claude models, with a reference Docker implementation.
+        tags: [hosted]
+      - name: Gemini computer use
+        url: https://ai.google.dev/gemini-api/docs/computer-use
+        repo: google-gemini/computer-use-preview
+        desc: Gemini API computer-use model and tool, with a reference browser agent.
+        tags: [hosted]
+      - name: Fara
+        url: https://github.com/microsoft/fara
+        repo: microsoft/fara
+        license: MIT
+        desc: Microsoft's small open-weight computer-use models for web tasks.
+        tags: [open-source]
+      - name: OpenCUA
+        url: https://opencua.xlang.ai
+        repo: xlang-ai/OpenCUA
+        license: MIT
+        desc: Open framework, dataset and models for training computer-use agents.
+        tags: [open-source]
+      - name: MolmoWeb
+        url: https://github.com/allenai/molmoweb
+        repo: allenai/molmoweb
+        license: Apache-2.0
+        desc: Ai2's open web-agent models and training data.
+        tags: [open-source]
+      - name: OmniParser
+        url: https://microsoft.github.io/OmniParser/
+        repo: microsoft/OmniParser
+        license: CC-BY-4.0
+        desc: Screen-parsing model that turns UI screenshots into structured elements for vision-only agents.
+        tags: [open-source]
+
+  - title: Consumer agentic browsers
+    intro: End-user browsers and assistants with a built-in agent.
+    entries:
+      - name: ChatGPT Atlas
+        url: https://chatgpt.com/atlas
+        desc: OpenAI's browser with ChatGPT built in and an agent mode that acts in tabs.
+      - name: Comet
+        url: https://www.perplexity.ai/comet
+        desc: Perplexity's Chromium-based browser with an assistant that can take actions on pages.
+      - name: Dia
+        url: https://www.diabrowser.com
+        desc: AI browser from The Browser Company with an assistant that works across tabs.
+      - name: Copilot Mode in Edge
+        url: https://www.microsoft.com/en-us/edge/copilot-mode
+        desc: Edge mode in which Copilot can reason over open tabs and carry out actions.
+      - name: Gemini in Chrome
+        url: https://gemini.google/overview/gemini-in-chrome/
+        desc: Gemini assistant built into Chrome, including agentic browsing.
+      - name: Opera Neon
+        url: https://www.operaneon.com
+        desc: Opera's subscription agentic browser with built-in agents and MCP and CLI access for external agents.
+      - name: BrowserOS
+        url: https://www.browseros.com
+        repo: browseros-ai/BrowserOS
+        license: AGPL-3.0
+        desc: Open-source Chromium fork with a built-in agent and support for local models.
+        tags: [open-source]
+      - name: Genspark AI Browser
+        url: https://www.genspark.ai/browser
+        desc: Chromium-based browser whose agent works in the user's signed-in tabs and asks before consequential steps.
+      - name: Strawberry
+        url: https://strawberrybrowser.com
+        desc: Browser with AI companions that run research and sales tasks across sites.
+      - name: Sigma
+        url: https://sigmabrowser.com
+        desc: AI browser with an agent for research and multi-step tasks.
+      - name: ChatGPT agent
+        url: https://openai.com/index/introducing-chatgpt-agent/
+        desc: ChatGPT mode that uses its own virtual browser and terminal to finish tasks; successor to Operator.
+
+  - title: Extensions
+    intro: Agents that live in the browser you already use.
+    entries:
+      - name: Claude in Chrome
+        url: https://claude.com/chrome
+        desc: Anthropic's Chrome extension that lets Claude read, click and fill forms in the side panel.
+      - name: Nanobrowser
+        url: https://nanobrowser.ai
+        repo: nanobrowser/nanobrowser
+        license: Apache-2.0
+        desc: Multi-agent web automation in a Chrome extension, using your own model keys.
+        tags: [open-source]
+      - name: rtrvr.ai
+        url: https://www.rtrvr.ai
+        desc: Extension and cloud agent that automates tasks and extracts data in the user's browser.
+        tags: [free-tier]
+      - name: HARPA AI
+        url: https://harpa.ai
+        desc: Chrome extension combining an AI assistant with page monitoring and automation commands.
+        tags: [free-tier]
+      - name: AIPex
+        url: https://github.com/AIPexStudio/AIPex
+        repo: AIPexStudio/AIPex
+        license: MIT
+        desc: Browser automation assistant as an extension, with no separate browser to install.
+        tags: [open-source]
+      - name: Fuji-Web
+        url: https://github.com/normal-computing-oss/fuji-web
+        repo: normal-computing-oss/fuji-web
+        license: Apache-2.0
+        desc: Side-panel agent that completes tasks on the current site.
+        tags: [open-source]
+      - name: Agent Browser Shield
+        url: https://github.com/pixiebrix/agent-browser-shield
+        repo: pixiebrix/agent-browser-shield
+        license: PolyForm-Shield-1.0.0
+        desc: Extension with rules that keep a browsing agent away from risky pages and actions.
+        tags: [source-available]
+
+  - title: Auth, credentials and session persistence
+    intro: Signing agents in, keeping them signed in, and letting sites know who they are.
+    entries:
+      - name: Playwright authentication
+        url: https://playwright.dev/docs/auth
+        desc: Guide to saving and reusing signed-in browser state with `storageState`.
+      - name: Browserbase Contexts
+        url: https://docs.browserbase.com/features/contexts
+        desc: Persist cookies, local storage and cache across Browserbase sessions.
+      - name: Kernel profiles
+        url: https://www.kernel.sh/docs/browsers/profiles
+        desc: Save and reload browser profiles so agents stay signed in between sessions.
+      - name: Steel credentials
+        url: https://docs.steel.dev/overview/credentials-api/overview
+        desc: Store site credentials that Steel injects into sessions without exposing them to the agent.
+      - name: Skyvern credentials
+        url: https://www.skyvern.com/docs/credentials/introduction
+        desc: Password, 2FA and TOTP handling for Skyvern workflows, with password-manager integrations.
+      - name: 1Password Secure Agentic Autofill
+        url: https://1password.com/blog/closing-the-credential-risk-gap-for-browser-use-ai-agents
+        desc: Fills credentials into an agent's browser at the moment of login, with human approval, so the model never sees them.
+      - name: Ethos
+        url: https://ethos-browser.com
+        desc: Chromium build on your own Macs that gives each agent a persistent signed-in persona, with approvals and live takeover, driven from a CLI.
+        tags: [invite-only]
+      - name: Web Bot Auth
+        url: https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/
+        repo: cloudflare/web-bot-auth
+        license: Apache-2.0
+        desc: Cloudflare's implementation of HTTP message signatures that identify agent traffic to sites.
+        tags: [open-source]
+      - name: Visa Trusted Agent Protocol
+        url: https://developer.visa.com/capabilities/trusted-agent-protocol
+        desc: Framework for merchants to recognise trusted AI agents and the consumer behind them at checkout.
+      - name: Auth0 for AI Agents
+        url: https://auth0.com/ai
+        desc: User authentication, token vault and async authorization for agents acting on a user's behalf.
+        tags: [hosted, free-tier]
+
+  - title: Human-in-the-loop and approvals
+    intro: Watch a run, approve a risky step, or take the wheel.
+    entries:
+      - name: Browserbase Live View
+        url: https://docs.browserbase.com/features/session-live-view
+        desc: Embeddable live view of a running session that a person can watch or control.
+      - name: Kernel live view
+        url: https://www.kernel.sh/docs/browsers/live-view
+        desc: Shareable live view of a cloud browser for monitoring and manual takeover.
+      - name: Hyperbrowser live view
+        url: https://docs.hyperbrowser.ai/sessions/live-view
+        desc: Embeddable live session view with optional user interaction.
+      - name: gotoHuman
+        url: https://www.gotohuman.com
+        desc: Review inbox and API for approving or editing agent outputs before they act.
+        tags: [hosted, free-tier]
+      - name: Magentic-UI action guards
+        url: https://www.microsoft.com/en-us/research/blog/magentic-ui-an-experimental-human-centered-web-agent/
+        desc: Microsoft Research write-up on co-planning, co-tasking and approval guards for a browser agent.
+
+  - title: Observability, recording and replay
+    intro: See what the agent saw and did, step by step.
+    entries:
+      - name: rrweb
+        url: https://www.rrweb.io
+        repo: rrweb-io/rrweb
+        license: MIT
+        desc: Records DOM mutations and replays web sessions as a lightweight, inspectable stream.
+        tags: [open-source]
+      - name: Playwright Trace Viewer
+        url: https://playwright.dev/docs/trace-viewer
+        desc: Timeline of actions, DOM snapshots, network and console for a Playwright run.
+        tags: [open-source]
+      - name: Chrome DevTools Recorder
+        url: https://developer.chrome.com/docs/devtools/recorder
+        desc: Records, replays and exports user flows from DevTools to Puppeteer scripts.
+      - name: Puppeteer Replay
+        url: https://github.com/puppeteer/replay
+        repo: puppeteer/replay
+        license: Apache-2.0
+        desc: Library that replays and converts Chrome DevTools Recorder flows.
+        tags: [open-source]
+      - name: Laminar
+        url: https://www.lmnr.ai
+        repo: lmnr-ai/lmnr
+        license: Apache-2.0
+        desc: Agent observability with browser session recordings synced to LLM traces.
+        tags: [open-source, hosted]
+      - name: Browserbase Session Replay
+        url: https://docs.browserbase.com/features/session-replay
+        desc: Replays of past sessions with logs and network events.
+      - name: Kernel replays
+        url: https://www.kernel.sh/docs/browsers/replays
+        desc: Video recordings of cloud browser sessions for debugging agent runs.
+      - name: Langfuse
+        url: https://langfuse.com
+        repo: langfuse/langfuse
+        license: MIT
+        desc: Open-source LLM tracing, evals and prompt management, with integrations for browser agent frameworks.
+        tags: [open-source, hosted]
+      - name: AgentOps
+        url: https://www.agentops.ai
+        repo: AgentOps-AI/agentops
+        license: MIT
+        desc: SDK for agent session replays, cost tracking and failure analysis.
+        tags: [open-source, hosted]
+      - name: Arize Phoenix
+        url: https://phoenix.arize.com
+        repo: Arize-ai/phoenix
+        license: Elastic-2.0
+        desc: OpenTelemetry-based tracing and evaluation for LLM applications and agents.
+        tags: [source-available]
+
+  - title: Benchmarks and evals
+    intro: How well browser agents actually do, and how to measure it.
+    entries:
+      - name: WebArena
+        url: https://webarena.dev
+        repo: web-arena-x/webarena
+        license: Apache-2.0
+        desc: Self-hosted replicas of e-commerce, forum, code and CMS sites with 812 long-horizon tasks.
+        tags: [open-source]
+      - name: VisualWebArena
+        url: https://jykoh.com/vwa
+        repo: web-arena-x/visualwebarena
+        license: MIT
+        desc: WebArena extension with tasks that require understanding images on the page.
+        tags: [open-source]
+      - name: WebArena-Verified
+        url: https://github.com/ServiceNow/webarena-verified
+        repo: ServiceNow/webarena-verified
+        license: Apache-2.0
+        desc: Audited version of WebArena with corrected tasks and deterministic evaluators.
+        tags: [open-source]
+      - name: Mind2Web
+        url: https://osu-nlp-group.github.io/Mind2Web/
+        repo: OSU-NLP-Group/Mind2Web
+        license: MIT
+        desc: Dataset of over 2,000 tasks across 137 real websites for generalist web agents.
+        tags: [open-source]
+      - name: Online-Mind2Web
+        url: https://github.com/OSU-NLP-Group/Online-Mind2Web
+        repo: OSU-NLP-Group/Online-Mind2Web
+        license: MIT
+        desc: Live-website benchmark of 300 tasks with an LLM-as-judge evaluator.
+        tags: [open-source]
+      - name: Mind2Web 2
+        url: https://osu-nlp-group.github.io/Mind2Web-2/
+        repo: OSU-NLP-Group/Mind2Web-2
+        license: MIT
+        desc: Benchmark for long-horizon agentic search judged by task-specific agent judges.
+        tags: [open-source]
+      - name: WebVoyager
+        url: https://github.com/MinorJerry/WebVoyager
+        repo: MinorJerry/WebVoyager
+        license: Apache-2.0
+        desc: Multimodal web agent and benchmark of tasks on 15 popular live websites.
+        tags: [open-source]
+      - name: BrowserGym
+        url: https://github.com/ServiceNow/BrowserGym
+        repo: ServiceNow/BrowserGym
+        license: Apache-2.0
+        desc: Gym environment that unifies MiniWoB++, WebArena, WorkArena and other web benchmarks.
+        tags: [open-source]
+      - name: AgentLab
+        url: https://github.com/ServiceNow/AgentLab
+        repo: ServiceNow/AgentLab
+        license: Apache-2.0
+        desc: Framework for building, running and comparing web agents on BrowserGym benchmarks.
+        tags: [open-source]
+      - name: WorkArena
+        url: https://github.com/ServiceNow/WorkArena
+        repo: ServiceNow/WorkArena
+        license: Apache-2.0
+        desc: Knowledge-work tasks on the ServiceNow platform for evaluating enterprise web agents.
+        tags: [open-source]
+      - name: MiniWoB++
+        url: https://miniwob.farama.org
+        repo: Farama-Foundation/MiniWoB-plusplus
+        license: MIT
+        desc: Over 100 small web-interaction environments for reinforcement learning and agent testing.
+        tags: [open-source]
+      - name: WebShop
+        url: https://webshop-pnlp.github.io
+        repo: princeton-nlp/WebShop
+        license: MIT
+        desc: Simulated e-commerce site with 12,000 crowd-sourced shopping instructions.
+        tags: [open-source]
+      - name: WebLINX
+        url: https://mcgill-nlp.github.io/weblinx/
+        repo: McGill-NLP/weblinx
+        license: Apache-2.0
+        desc: Conversational web-navigation benchmark with 100,000 interactions from expert demonstrations.
+        tags: [open-source]
+      - name: WebChoreArena
+        url: https://webchorearena.github.io
+        repo: WebChoreArena/WebChoreArena
+        license: Apache-2.0
+        desc: 532 tedious, memory-heavy tasks built on the WebArena sites.
+        tags: [open-source]
+      - name: BrowseComp
+        url: https://openai.com/index/browsecomp/
+        desc: OpenAI benchmark of 1,266 hard-to-find facts that require persistent browsing.
+      - name: OSWorld
+        url: https://os-world.github.io
+        repo: xlang-ai/OSWorld
+        license: Apache-2.0
+        desc: Real desktop environments for evaluating computer-use agents, including browser tasks.
+        tags: [open-source]
+      - name: ClawBench
+        url: https://github.com/TIGER-AI-Lab/ClawBench
+        repo: TIGER-AI-Lab/ClawBench
+        license: Apache-2.0
+        desc: Benchmark of everyday online tasks on live websites for browser agents.
+        tags: [open-source]
+      - name: AgentRewardBench
+        url: https://agent-reward-bench.github.io
+        repo: McGill-NLP/agent-reward-bench
+        desc: Benchmark for how well LLM judges evaluate web-agent trajectories.
+      - name: REAL
+        url: https://www.realevals.xyz
+        desc: Deterministic replicas of popular websites for evaluating and training web agents.
+      - name: HUD
+        url: https://github.com/hud-evals/hud-python
+        repo: hud-evals/hud-python
+        license: MIT
+        desc: SDK and platform for building agent environments and running browser and desktop evals.
+        tags: [open-source, hosted]
+      - name: Steel Leaderboard
+        url: https://leaderboard.steel.dev
+        desc: Steel's leaderboard of reported scores for browser, computer-use and coding agents.
+
+  - title: Protocols and standards
+    entries:
+      - name: Chrome DevTools Protocol
+        url: https://chromedevtools.github.io/devtools-protocol/
+        repo: ChromeDevTools/devtools-protocol
+        desc: Low-level protocol for instrumenting, inspecting and driving Chromium; the transport under most agent stacks.
+      - name: WebDriver BiDi
+        url: https://w3c.github.io/webdriver-bidi/
+        repo: w3c/webdriver-bidi
+        desc: W3C bidirectional, cross-browser automation protocol that brings CDP-style events to WebDriver.
+      - name: WebDriver
+        url: https://w3c.github.io/webdriver/
+        desc: W3C standard for remote control of browsers over HTTP, implemented by every major browser.
+      - name: Model Context Protocol
+        url: https://modelcontextprotocol.io
+        repo: modelcontextprotocol/modelcontextprotocol
+        desc: Open protocol for connecting models to tools; the common way browsers are exposed to agents.
+      - name: WebMCP
+        url: https://webmachinelearning.github.io/webmcp/
+        repo: webmachinelearning/webmcp
+        desc: Proposed web API that lets pages expose structured tools to in-browser agents.
+      - name: Web Bot Auth draft
+        url: https://datatracker.ietf.org/doc/draft-meunier-web-bot-auth-architecture/
+        desc: IETF draft for cryptographically identifying automated clients with HTTP message signatures.
+      - name: Agent Payments Protocol (AP2)
+        url: https://ap2-protocol.org
+        desc: Open protocol from Google and partners for agent-initiated payments with verifiable user mandates.
+      - name: Agentic Commerce Protocol
+        url: https://www.agenticcommerce.dev
+        desc: Open standard from OpenAI and Stripe for agents completing purchases with merchants.
+      - name: llms.txt
+        url: https://llmstxt.org
+        desc: Proposal for a Markdown file that gives LLMs a concise map of a site.
+
+  - title: Papers
+    entries:
+      - name: "WebGPT: Browser-assisted question-answering with human feedback"
+        url: https://arxiv.org/abs/2112.09332
+        desc: OpenAI, 2021. Fine-tunes GPT-3 to answer questions with a text-based browser.
+        tags: [paper]
+      - name: "WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents"
+        url: https://arxiv.org/abs/2207.01206
+        desc: Princeton, 2022. Simulated shopping environment and agents trained with imitation and RL.
+        tags: [paper]
+      - name: "Mind2Web: Towards a Generalist Agent for the Web"
+        url: https://arxiv.org/abs/2306.06070
+        desc: OSU, 2023. Dataset and MindAct baseline for generalizing across real websites.
+        tags: [paper]
+      - name: "WebArena: A Realistic Web Environment for Building Autonomous Agents"
+        url: https://arxiv.org/abs/2307.13854
+        desc: CMU, 2023. Reproducible multi-site environment and benchmark for long-horizon web tasks.
+        tags: [paper]
+      - name: "A Real-World WebAgent with Planning, Long Context Understanding, and Program Synthesis"
+        url: https://arxiv.org/abs/2307.12856
+        desc: Google DeepMind, 2023. Plans, summarizes HTML and writes Python to act on real sites.
+        tags: [paper]
+      - name: "Set-of-Mark Prompting Unleashes Extraordinary Visual Grounding in GPT-4V"
+        url: https://arxiv.org/abs/2310.11441
+        desc: Microsoft, 2023. Labels interactive regions on screenshots, a technique most vision agents now use.
+        tags: [paper]
+      - name: "GPT-4V(ision) is a Generalist Web Agent, if Grounded"
+        url: https://arxiv.org/abs/2401.01614
+        desc: OSU, 2024. SeeAct framework and the grounding gap for multimodal web agents.
+        tags: [paper]
+      - name: "WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models"
+        url: https://arxiv.org/abs/2401.13919
+        desc: Zhejiang University and Tencent, 2024. Screenshot-based agent evaluated on live websites.
+        tags: [paper]
+      - name: "Tree Search for Language Model Agents"
+        url: https://arxiv.org/abs/2407.01476
+        desc: CMU, 2024. Best-first search at inference time improves web-agent success rates.
+        tags: [paper]
+      - name: "Agent Workflow Memory"
+        url: https://arxiv.org/abs/2409.07429
+        desc: CMU and MIT, 2024. Agents induce reusable workflows from past runs and reuse them on new tasks.
+        tags: [paper]
+      - name: "AgentOccam: A Simple Yet Strong Baseline for LLM-Based Web Agents"
+        url: https://arxiv.org/abs/2410.13825
+        desc: 2024. Shows that aligning observation and action spaces with the model matters more than added machinery.
+        tags: [paper]
+      - name: "WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning"
+        url: https://arxiv.org/abs/2411.02337
+        desc: Tsinghua, 2024. Online RL with a self-generated curriculum for open-weight web agents.
+        tags: [paper]
+      - name: "Is Your LLM Secretly a World Model of the Internet? Model-Based Planning for Web Agents"
+        url: https://arxiv.org/abs/2411.06559
+        desc: OSU, 2024. WebDreamer simulates action outcomes with an LLM before acting.
+        tags: [paper]
+      - name: "Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks"
+        url: https://arxiv.org/abs/2411.04468
+        desc: Microsoft, 2024. Orchestrator with a dedicated web-surfer agent.
+        tags: [paper]
+      - name: "UI-TARS: Pioneering Automated GUI Interaction with Native Agents"
+        url: https://arxiv.org/abs/2501.12326
+        desc: ByteDance, 2025. End-to-end GUI agent model trained on large-scale screenshots and traces.
+        tags: [paper]
+      - name: "An Illusion of Progress? Assessing the Current State of Web Agents"
+        url: https://arxiv.org/abs/2504.01382
+        desc: OSU, 2025. Re-evaluates web agents on live sites and finds much lower success than reported.
+        tags: [paper]
+      - name: "EIA: Environmental Injection Attack on Generalist Web Agents for Privacy Leakage"
+        url: https://arxiv.org/abs/2409.11295
+        desc: 2024. Hidden page elements trick web agents into leaking user data.
+        tags: [paper]
+      - name: "Attacking Vision-Language Computer Agents via Pop-ups"
+        url: https://arxiv.org/abs/2411.02391
+        desc: 2024. Adversarial pop-ups divert computer-use agents from their tasks.
+        tags: [paper]
+      - name: "WASP: Benchmarking Web Agent Security Against Prompt Injection Attacks"
+        url: https://arxiv.org/abs/2504.18575
+        desc: Meta, 2025. Prompt-injection benchmark for web agents in realistic environments.
+        tags: [paper]
+      - name: "OpenCUA: Open Foundations for Computer-Use Agents"
+        url: https://arxiv.org/abs/2508.09123
+        desc: HKU and others, 2025. Open data, tooling and models for computer-use agents.
+        tags: [paper]
+      - name: "Fara-7B: An Efficient Agentic Model for Computer Use"
+        url: https://arxiv.org/abs/2511.19663
+        desc: Microsoft, 2025. A 7B model trained on synthetic web trajectories for on-device computer use.
+        tags: [paper]
+
+  - title: Articles and talks
+    entries:
+      - name: Developing a computer use model
+        url: https://www.anthropic.com/news/developing-computer-use
+        desc: Anthropic on how Claude learned to operate computers from screenshots, and where it still fails.
+      - name: Introducing Operator
+        url: https://openai.com/index/introducing-operator/
+        desc: OpenAI's launch post for its first browser agent, covering takeover mode and confirmations.
+      - name: Piloting Claude in Chrome
+        url: https://claude.com/resources/articles/claude-for-chrome
+        desc: Anthropic on prompt-injection risk in browser agents and the mitigations behind its extension.
+      - name: Agentic browser security and indirect prompt injection in Comet
+        url: https://brave.com/blog/comet-prompt-injection/
+        desc: Brave's security team demonstrates how page content can hijack an agentic browser.
+      - name: When you give a Claude a mouse
+        url: https://www.oneusefulthing.org/p/when-you-give-a-claude-a-mouse
+        desc: Ethan Mollick's early hands-on look at computer-use agents.
+      - name: Forget IPs, using cryptography to verify bot and agent traffic
+        url: https://blog.cloudflare.com/web-bot-auth/
+        desc: Cloudflare on signing agent requests so sites can tell agents apart.
+
+  - title: Related lists
+    entries:
+      - name: Awesome Web Agents
+        url: https://github.com/steel-dev/awesome-web-agents
+        repo: steel-dev/awesome-web-agents
+        desc: Tools, frameworks and resources for building web agents.
+      - name: Awesome Browser Automation
+        url: https://github.com/angrykoala/awesome-browser-automation
+        repo: angrykoala/awesome-browser-automation
+        desc: Browser automation tools, libraries and testing frameworks.
+      - name: Awesome Computer Use
+        url: https://github.com/ranpox/awesome-computer-use
+        repo: ranpox/awesome-computer-use
+        desc: Papers, blogs and projects on computer-use GUI agents.
+      - name: HeadlessBrowsers
+        url: https://github.com/dhamaniasad/HeadlessBrowsers
+        repo: dhamaniasad/HeadlessBrowsers
+        desc: A list of headless web browsers.
+      - name: Awesome AI Agents
+        url: https://github.com/e2b-dev/awesome-ai-agents
+        repo: e2b-dev/awesome-ai-agents
+        desc: AI agents and agent frameworks across domains.
+      - name: Awesome Web Scraping
+        url: https://github.com/lorien/awesome-web-scraping
+        repo: lorien/awesome-web-scraping
+        desc: Libraries, tools and APIs for web scraping and data processing.
