@@ -242,6 +242,12 @@ sections:
         license: MIT
         desc: Microsoft Research's experimental human-centered agent for the browser and local files, formerly Magentic-UI.
         tags: [open-source]
+      - name: OpenBrowser
+        url: https://github.com/billy-enrizky/openbrowser-ai
+        repo: billy-enrizky/openbrowser-ai
+        license: MIT
+        desc: Direct-CDP browser automation harness with a CodeAgent loop executing Python in a persistent namespace.
+        tags: [open-source]
 
   - title: MCP servers and CLIs
     intro: Give coding agents and chat clients a browser as a tool.
@@ -251,6 +257,12 @@ sections:
         repo: microsoft/playwright-mcp
         license: Apache-2.0
         desc: MCP server that exposes Playwright through accessibility snapshots rather than screenshots.
+        tags: [open-source]
+      - name: Playwright CLI
+        url: https://playwright.dev/docs/getting-started-cli
+        repo: microsoft/playwright-cli
+        license: Apache-2.0
+        desc: Official token-efficient Playwright CLI and installable skills built for coding agents.
         tags: [open-source]
       - name: Chrome DevTools MCP
         url: https://github.com/ChromeDevTools/chrome-devtools-mcp
@@ -293,6 +305,12 @@ sections:
         repo: mozilla/firefox-mcp
         license: Apache-2.0
         desc: Mozilla's MCP server for browsing and debugging pages in Firefox.
+        tags: [open-source]
+      - name: Selenium MCP
+        url: https://github.com/SeleniumHQ/mcp
+        repo: SeleniumHQ/mcp
+        license: Apache-2.0
+        desc: Official Model Context Protocol server from the Selenium project, exposing accessibility snapshots and element refs.
         tags: [open-source]
       - name: OpenCLI
         url: https://github.com/jackwener/OpenCLI
@@ -787,6 +805,10 @@ sections:
       - name: "Fara-7B: An Efficient Agentic Model for Computer Use"
         url: https://arxiv.org/abs/2511.19663
         desc: Microsoft, 2025. A 7B model trained on synthetic web trajectories for on-device computer use.
+        tags: [paper]
+      - name: "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning"
+        url: https://arxiv.org/abs/2612.27067
+        desc: Ai2, 2026. Open visual web agent trained with reinforcement learning and fully released data and recipes.
         tags: [paper]
 
   - title: Articles and talks

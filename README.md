@@ -4,7 +4,7 @@
 
 > A curated list of browsers, browser infrastructure, frameworks, benchmarks and research for AI agents that use the web.
 
-AI browser agents read web pages and act in a real browser: they click, type, sign in and finish tasks. This list covers the whole stack behind them: browsers for AI agents (cloud and headless browsers built for LLM agents), browser agent frameworks, MCP servers, computer-use models, consumer agentic browsers, auth and session persistence, human-in-the-loop controls, observability, benchmarks, protocols and papers. 164 entries, each checked by hand and link-checked weekly.
+AI browser agents read web pages and act in a real browser: they click, type, sign in and finish tasks. This list covers the whole stack behind them: browsers for AI agents (cloud and headless browsers built for LLM agents), browser agent frameworks, MCP servers, computer-use models, consumer agentic browsers, auth and session persistence, human-in-the-loop controls, observability, benchmarks, protocols and papers. 168 entries, each checked by hand and link-checked weekly.
 
 Maintained by the team behind [Ethos](https://ethos-browser.com). Corrections and additions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -86,6 +86,7 @@ Libraries that turn a model into an agent that reads pages and acts in a browser
 - [Workflow Use](https://github.com/browser-use/workflow-use) - Records browser workflows once and replays them deterministically, with an agent as fallback. [![GitHub stars](https://img.shields.io/github/stars/browser-use/workflow-use?style=flat-square&label=%E2%98%85&color=555)](https://github.com/browser-use/workflow-use) `open-source` `AGPL-3.0`
 - [CUAWright](https://github.com/microsoft/CUAWright) - Minimal browser and desktop agent framework from Microsoft Research for long-horizon tasks. [![GitHub stars](https://img.shields.io/github/stars/microsoft/CUAWright?style=flat-square&label=%E2%98%85&color=555)](https://github.com/microsoft/CUAWright) `open-source` `MIT`
 - [MagenticLite](https://github.com/microsoft/magentic-ui) - Microsoft Research's experimental human-centered agent for the browser and local files, formerly Magentic-UI. [![GitHub stars](https://img.shields.io/github/stars/microsoft/magentic-ui?style=flat-square&label=%E2%98%85&color=555)](https://github.com/microsoft/magentic-ui) `open-source` `MIT`
+- [OpenBrowser](https://github.com/billy-enrizky/openbrowser-ai) - Direct-CDP browser automation harness with a CodeAgent loop executing Python in a persistent namespace. [![GitHub stars](https://img.shields.io/github/stars/billy-enrizky/openbrowser-ai?style=flat-square&label=%E2%98%85&color=555)](https://github.com/billy-enrizky/openbrowser-ai) `open-source` `MIT`
 
 **[⬆ back to top](#contents)**
 
@@ -94,6 +95,7 @@ Libraries that turn a model into an agent that reads pages and acts in a browser
 Give coding agents and chat clients a browser as a tool.
 
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server that exposes Playwright through accessibility snapshots rather than screenshots. [![GitHub stars](https://img.shields.io/github/stars/microsoft/playwright-mcp?style=flat-square&label=%E2%98%85&color=555)](https://github.com/microsoft/playwright-mcp) `open-source` `Apache-2.0`
+- [Playwright CLI](https://playwright.dev/docs/getting-started-cli) - Official token-efficient Playwright CLI and installable skills built for coding agents. [![GitHub stars](https://img.shields.io/github/stars/microsoft/playwright-cli?style=flat-square&label=%E2%98%85&color=555)](https://github.com/microsoft/playwright-cli) `open-source` `Apache-2.0`
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) - MCP server from the Chrome DevTools team for driving, debugging and profiling a live Chrome. [![GitHub stars](https://img.shields.io/github/stars/ChromeDevTools/chrome-devtools-mcp?style=flat-square&label=%E2%98%85&color=555)](https://github.com/ChromeDevTools/chrome-devtools-mcp) `open-source` `BSD-3-Clause`
 - [agent-browser](https://github.com/vercel-labs/agent-browser) - Browser automation CLI for agents with compact snapshots and element refs. [![GitHub stars](https://img.shields.io/github/stars/vercel-labs/agent-browser?style=flat-square&label=%E2%98%85&color=555)](https://github.com/vercel-labs/agent-browser) `open-source` `Apache-2.0`
 - [Browser Harness](https://github.com/browser-use/browser-harness) - Connects Claude Code, Codex or Cursor to your own signed-in Chrome. [![GitHub stars](https://img.shields.io/github/stars/browser-use/browser-harness?style=flat-square&label=%E2%98%85&color=555)](https://github.com/browser-use/browser-harness) `open-source` `MIT`
@@ -101,6 +103,7 @@ Give coding agents and chat clients a browser as a tool.
 - [Chrome MCP Server](https://github.com/hangwin/mcp-chrome) - Chrome extension that exposes browser control, tabs, history and semantic search over MCP. [![GitHub stars](https://img.shields.io/github/stars/hangwin/mcp-chrome?style=flat-square&label=%E2%98%85&color=555)](https://github.com/hangwin/mcp-chrome) `open-source` `MIT`
 - [Playwriter](https://github.com/remorses/playwriter) - Chrome extension and CLI that let agents run Playwright snippets in your own browser. [![GitHub stars](https://img.shields.io/github/stars/remorses/playwriter?style=flat-square&label=%E2%98%85&color=555)](https://github.com/remorses/playwriter) `open-source` `MIT`
 - [Firefox MCP](https://github.com/mozilla/firefox-mcp) - Mozilla's MCP server for browsing and debugging pages in Firefox. [![GitHub stars](https://img.shields.io/github/stars/mozilla/firefox-mcp?style=flat-square&label=%E2%98%85&color=555)](https://github.com/mozilla/firefox-mcp) `open-source` `Apache-2.0`
+- [Selenium MCP](https://github.com/SeleniumHQ/mcp) - Official Model Context Protocol server from the Selenium project, exposing accessibility snapshots and element refs. [![GitHub stars](https://img.shields.io/github/stars/SeleniumHQ/mcp?style=flat-square&label=%E2%98%85&color=555)](https://github.com/SeleniumHQ/mcp) `open-source` `Apache-2.0`
 - [OpenCLI](https://github.com/jackwener/OpenCLI) - Turns websites into CLI commands and drives a signed-in Chrome for coding agents. [![GitHub stars](https://img.shields.io/github/stars/jackwener/OpenCLI?style=flat-square&label=%E2%98%85&color=555)](https://github.com/jackwener/OpenCLI) `open-source` `Apache-2.0`
 - [BrowserSkill](https://github.com/Tencent/BrowserSkill) - CLI and extension that let agents use your signed-in browser in background tabs. [![GitHub stars](https://img.shields.io/github/stars/Tencent/BrowserSkill?style=flat-square&label=%E2%98%85&color=555)](https://github.com/Tencent/BrowserSkill) `open-source` `MIT`
 - [mcp-browser-use](https://github.com/Saik0s/mcp-browser-use) - MCP server that runs Browser Use agents and deep-research tasks. [![GitHub stars](https://img.shields.io/github/stars/Saik0s/mcp-browser-use?style=flat-square&label=%E2%98%85&color=555)](https://github.com/Saik0s/mcp-browser-use) `open-source` `MIT`
@@ -265,6 +268,7 @@ How well browser agents actually do, and how to measure it.
 - [WASP: Benchmarking Web Agent Security Against Prompt Injection Attacks](https://arxiv.org/abs/2504.18575) - Meta, 2025. Prompt-injection benchmark for web agents in realistic environments.
 - [OpenCUA: Open Foundations for Computer-Use Agents](https://arxiv.org/abs/2508.09123) - HKU and others, 2025. Open data, tooling and models for computer-use agents.
 - [Fara-7B: An Efficient Agentic Model for Computer Use](https://arxiv.org/abs/2511.19663) - Microsoft, 2025. A 7B model trained on synthetic web trajectories for on-device computer use.
+- [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](https://arxiv.org/abs/2612.27067) - Ai2, 2026. Open visual web agent trained with reinforcement learning and fully released data and recipes.
 
 **[⬆ back to top](#contents)**
 
