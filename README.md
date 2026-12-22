@@ -6,7 +6,7 @@
 
 AI browser agents read web pages and act in a real browser: they click, type, sign in and finish tasks. This list covers the whole stack behind them: browsers for AI agents (cloud and headless browsers built for LLM agents), browser agent frameworks, MCP servers, computer-use models, consumer agentic browsers, auth and session persistence, human-in-the-loop controls, observability, benchmarks, protocols and papers. 168 entries, each checked by hand and link-checked weekly.
 
-Maintained by the team behind [Ethos](https://ethos-browser.com). Corrections and additions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+Maintained by the team behind [Ethos](https://ethos-browser.com). For an overview of how these categories fit together, see [The browser agent stack: what 160+ tools actually cover](https://ethos-browser.com/blog/mapping-the-browser-agent-stack). Corrections and additions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 **Tags:** `hosted` managed service · `self-hosted` runs on your own machines or cloud · `open-source` source code is public under an OSI-approved license · `source-available` source is public under a non-OSI license (SSPL, ELv2, PolyForm) · `free-tier` hosted plan with free usage · `invite-only` access by application or waitlist. Star counts are live badges.
 
